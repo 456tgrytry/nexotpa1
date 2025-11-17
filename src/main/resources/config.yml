@@ -1,0 +1,26 @@
+expiry_time: 30
+
+#msg
+messages:
+  usage_tpa: "Uso: /tpa <jogador>"
+  player_not_found: "&cJogador não encontrado ou múltiplas correspondências."
+  tpa_disabled: "&cEste jogador desativou solicitações de teleporte."
+  tpa_request: " &edeseja se teleportar até você."
+  tpa_sent: "&eSolicitação de teleporte enviada para "
+  no_request: "&cNenhuma solicitação de teleporte para aceitar."
+  tpa_accepted: "&aVocê aceitou a solicitação de teleporte."
+  tpa_accepted_other: "&aSua solicitação de teleporte foi aceita."
+  player_offline: "&cO jogador que enviou a solicitação não está mais online."
+  tpa_denied: "&cVocê recusou a solicitação de teleporte."
+  tpa_denied_other: "&cSua solicitação de teleporte foi recusada."
+  no_tpa_deny: "&cNenhuma solicitação de teleporte para recusar."
+  toggle_enabled: "&eVocê ativou as solicitações de teleporte."
+  toggle_disabled: "&eVocê desativou as solicitações de teleporte."
+  tpa_expire: "&cSolicitação de teleporte expirada."
+  color_code: "&b"
+  # java
+  accept: "&a[Aceitar]"
+  deny: "&c[Recusar]"
+  # msg Bugrock kskkskks
+  tpa_request_form: " &fgostaria de teleportar para você. Escolha uma opção abaixo."
+  tpa_bedrock_msg: "&eDigite /tpaccept para aceitar ou /tpadeny para recusar."
